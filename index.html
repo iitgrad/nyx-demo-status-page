@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nyx Demo Status Page</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="top-banner" class="top-banner" role="status" aria-live="polite"></div>
+    <main class="page-shell">
+      <section class="hero-card">
+        <p class="eyebrow">Repo Workflow Demo</p>
+        <h1 id="app-title">Loading...</h1>
+        <p class="subtitle">
+          A tiny, deployable status page designed for safe repo automation tests.
+        </p>
+      </section>
+
+      <section class="status-grid" aria-label="Application status">
+        <article class="status-card">
+          <p class="card-label">Current Version</p>
+          <p id="version-string" class="card-value">--</p>
+        </article>
+        <article class="status-card">
+          <p class="card-label">Experimental Banner</p>
+          <p id="feature-flag" class="card-value">--</p>
+        </article>
+      </section>
+
+      <section
+        id="experimental-banner"
+        class="experimental-banner is-hidden"
+        role="note"
+        aria-live="polite"
+      ></section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

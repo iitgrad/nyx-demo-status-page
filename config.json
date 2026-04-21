@@ -1,0 +1,15 @@
+{
+  "appTitle": "Nyx Demo Status Page",
+  "version": "0.1.0",
+  "topBanner": {
+    "text": "Welcome to Nyx Demo",
+    "tone": "slate"
+  },
+  "featureFlags": {
+    "showExperimentalBanner": false
+  },
+  "experimentalBanner": {
+    "text": "Experimental mode is enabled for testing.",
+    "tone": "warning"
+  }
+}
